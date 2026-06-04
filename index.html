@@ -91,7 +91,7 @@
             </div>
             <div class="grid-item">
               <span class="purple">2+</span>
-              <p>Job Projects Completed</p>
+              <p>Work Projects Completed</p>
             </div>
             <div class="grid-item">
               <span class="yellow">4+</span>
@@ -284,12 +284,6 @@
 
     <script>
       const projects = {
-        schedulr: {
-          tag: "[ FEATURED PROJECT ]",
-          title: "Schedulr",
-          desc: `A side project I'm most proud of — currently live and actively developed. It's a booking platform for various businesses, aiming to provide a minimalist, simple, and more affordable alternative to competing platforms. I started building it primarily to sharpen my programming skills and challenge myself to deliver a full project solo.`,
-          tags: ["React", "TypeScript", "Node.js", "Kysely", "SQL", "shadcn"],
-        },
         mojpresov: {
           tag: "[ WORK PROJECT ]",
           title: "Moj Presov",
@@ -304,6 +298,18 @@
             "Kysely",
             "MUI",
           ],
+        },
+        stapro: {
+          tag: "[ WORK PROJECT ]",
+          title: "Stapro",
+          desc: `A healthcare software project. Contributed to backend migration from PHP to Node.js, implemented smaller frontend features in Next.js, assisted in the implementation of an auth server, and handled debugging and fixing of various backend issues.`,
+          tags: ["Next.js", "TypeScript", "MongoDB", "OpenAPI"],
+        },
+        sportnet: {
+          tag: "[ WORK PROJECT ]",
+          title: "Sportnet",
+          desc: `A sports media platform. Worked on modifications to the homepage and article layout, refactored components in a legacy React project, developed a script for automated video processing and storage, and handled bug fixing and UI improvements.`,
+          tags: ["Next.js", "React", "TypeScript", "Node.js"],
         },
         deadlift: {
           tag: "[ PERSONAL PROJECT ]",
@@ -328,13 +334,8 @@
 
       const projectsGrid = document.getElementById("projects-grid");
       for (const [id, p] of Object.entries(projects)) {
-        const isFeatured = p.tag.includes("FEATURED") || id === "schedulr";
-        const badgeHtml = isFeatured
-          ? `<div class="featured-badge">★ FEATURED</div>`
-          : "";
         const html = `
-          <div class="grid-item ${isFeatured ? "featured" : ""}">
-            ${badgeHtml}
+          <div class="grid-item">
             <div class="project-tag">${p.tag.replace("[ FEATURED PROJECT ]", "[ SIDE PROJECT ]")}</div>
             <div class="project-title">${p.title}</div>
             <div class="project-description">
